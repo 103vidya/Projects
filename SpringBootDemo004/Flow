@@ -1,0 +1,25 @@
+Same as Program  + 
+		we are handling the GLoble Excpetion not tyhe Local / old approch 
+		
+		Creat package as excperion 
+		Create class GLoble Excletpion 
+		Create induvudal Custom Excpetion 
+		
+		
+		
+		+
+		
+		
+		Swagger also 
+		
+		 <!-- Swagger / OpenAPI (WORKS with Spring Boot 3) -->
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>2.5.0</version>
+        </dependency>
+		
+		
+		Notiing else 
+		
+		
